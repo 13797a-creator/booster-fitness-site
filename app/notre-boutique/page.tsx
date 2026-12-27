@@ -36,7 +36,7 @@ export default async function NotreBoutique() {
           <a href="mailto:contact@booster-dakar.com">contact@booster-dakar.com</a>
           <a className="bouton vert" href={lienWhatsApp("Bonjour Booster, je passe à la boutique.")} target="_blank" rel="noreferrer">WhatsApp</a>
         </div>
-        <img className="case large" src="/img/equipe-rayons.jpg" alt="Les rayons de la boutique" loading="lazy" data-reveal />
+        <img className="case large" src="/img/vitrine.jpg" alt="La vitrine de la boutique éclairée le soir" loading="lazy" data-reveal />
       </div>
 
       <section className="section histoire">
