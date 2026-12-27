@@ -1,0 +1,123 @@
+[
+ {
+  "id": "cmwckq6m405epjr9oahmgndg2",
+  "name": "Evl mass gainer ",
+  "brand": "Evl",
+  "category": "PROTEINS",
+  "price": 60000,
+  "originalPrice": null,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/media/avatars/cmraz339d003oge3y0tikc3r6/b8f3679b-8071-4ce4-a2cf-284816a68a94.jpg",
+  "flavor": "Vanille "
+ },
+ {
+  "id": "cmpap01yq000bnko6im71fray",
+  "name": "Redcon1 Total War Pump (20 doses)",
+  "brand": "Redcon1",
+  "category": "ENERGY",
+  "price": 25000,
+  "originalPrice": null,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpap01yq000bnko6im71fray_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpap01yi000anko6zhfmfbne",
+  "name": "Redcon1 Grunt EAA (30 doses)",
+  "brand": "Redcon1",
+  "category": "BCAA",
+  "price": 25000,
+  "originalPrice": null,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpap01yi000anko6zhfmfbne_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpap01yb0009nko6av6l2ayu",
+  "name": "Redcon1 Total War (30 doses)",
+  "brand": "Redcon1",
+  "category": "ENERGY",
+  "price": 25000,
+  "originalPrice": 32000,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpap01yb0009nko6av6l2ayu_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpap01x30002nko6g6vhoihr",
+  "name": "EVL BCAA Energy (30 doses)",
+  "brand": "EVL",
+  "category": "BCAA",
+  "price": 25000,
+  "originalPrice": null,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpap01x30002nko6g6vhoihr_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpap01wy0001nko6bastxowt",
+  "name": "Rule One Pre lift - Pré workout(30 doses)",
+  "brand": "Rule",
+  "category": "ENERGY",
+  "price": 20000,
+  "originalPrice": 25000,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpap01wy0001nko6bastxowt_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpamuju700053u5srt91g6rm",
+  "name": "Rule One Proteins Lean (60 gélules)",
+  "brand": "Rule",
+  "category": "FAT_BURNERS",
+  "price": 25000,
+  "originalPrice": 30000,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpamuju700053u5srt91g6rm_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpamuju600043u5snwtesksl",
+  "name": "Rule One Creatine Monohydrate (30 doses)",
+  "brand": "Rule",
+  "category": "CREATINE",
+  "price": 25000,
+  "originalPrice": 34000,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpamuju600043u5snwtesksl_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpamuju400033u5sufh9orrz",
+  "name": "EVL Z-Matrix -ZMA (240 Gélules)",
+  "brand": "EVL",
+  "category": "ENERGY",
+  "price": 25000,
+  "originalPrice": 30000,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpamuju400033u5sufh9orrz_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpamuju000013u5smc8zmipw",
+  "name": "EVL Shilajit (60 gélules)",
+  "brand": "EVL",
+  "category": "ENERGY",
+  "price": 15000,
+  "originalPrice": 31000,
+  "stock": 99,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpamuju000013u5smc8zmipw_0.png",
+  "flavor": null
+ },
+ {
+  "id": "cmpamujtw00003u5s88upfwb5",
+  "name": "EVL Collagen Peptides (30 doses)",
+  "brand": "EVL",
+  "category": "PROTEINS",
+  "price": 30000,
+  "originalPrice": 33000,
+  "stock": 0,
+  "imageUrl": "https://backend-production-1983.up.railway.app/static/products/cmpamujtw00003u5s88upfwb5_0.png",
+  "flavor": null
+ }
+]
