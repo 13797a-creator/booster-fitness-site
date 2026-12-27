@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { lienWhatsApp } from "@/lib/infos";
 
@@ -45,7 +46,9 @@ export default function Diaporama() {
             {i === 0 ? <h1>{d.titre}<br /><em>{d.fort}</em></h1> : <h2 className="geant">{d.titre}<br /><em>{d.fort}</em></h2>}
             <p className="chapo">{d.texte}</p>
             <div className="actions">
-              <a className="bouton" href={d.lien === "whatsapp" ? lienWhatsApp("Bonjour Booster, je souhaite un conseil.") : d.lien}>{d.cta}</a>
+              {d.lien === "whatsapp"
+                ? <a className="bouton" href={lienWhatsApp("Bonjour Booster, je souhaite un conseil.")}>{d.cta}</a>
+                : <Link className="bouton" href={d.lien}>{d.cta}</Link>}
               <a className="bouton verre" href="#objectifs">Mes objectifs</a>
             </div>
           </div>

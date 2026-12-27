@@ -33,7 +33,7 @@ export default function Support({ page, anglais }: { page: PageLegale; anglais: 
       </header>
       <div className="contacts">
         {contacts.map(({ titre, valeur, delai, href, Icone }) => (
-          <a key={titre} href={href}><Icone /><h2>{titre}</h2><strong>{valeur}</strong><span>{delai}</span></a>
+          <Link key={titre} href={href}><Icone /><h2>{titre}</h2><strong>{valeur}</strong><span>{delai}</span></Link>
         ))}
       </div>
       <div className="support-corps">
