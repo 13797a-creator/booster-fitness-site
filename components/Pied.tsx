@@ -8,7 +8,7 @@ export default function Pied() {
       <footer className="pied">
         <div className="pied-grille">
           <div>
-            <img src="/img/logo-sombre.png" alt="Booster Fitness" />
+            <img src="/img/logo-booster.png" alt="Booster Fitness" />
             <p>Nutrition sportive à Dakar depuis 2021. Point E, Rue 1 x A, en face de la Fondation Kéba Mbaye.</p>
           </div>
           <nav aria-label="Explorer">

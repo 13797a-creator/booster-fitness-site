@@ -21,7 +21,7 @@ export default function Entete() {
   return (
     <header className={`entete${ouvert ? " ouverte" : ""}${chemin === "/" ? "" : " fixe"}`}>
       <Link href="/" className="marque" aria-label="Booster Fitness, accueil">
-        <img src="/img/logo-sombre.png" alt="Booster Fitness" />
+        <img src="/img/logo-booster.png" alt="Booster Fitness" />
       </Link>
       <nav id="menu">
         {LIENS.map(([h, t]) => (<Link key={h} href={h} aria-current={chemin === h ? "page" : undefined}>{t}</Link>))}
